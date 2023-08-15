@@ -1,0 +1,4 @@
+Tôi là Nguyễn Hồng Nhật, một kiến trúc sư có hành trình khởi đầu từ vùng đất Nghệ An và phát triển dần theo năm tháng học tập tại thủ đô Hà Nội. Tôi đã hoàn thành chương trình học song ngữ tại trường THPT chuyên Nguyễn Huệ – Hà Nội. Năm 2013, sau khi tốt nghiệp Khoa Kiến trúc tại Đại học Kiến trúc Hà Nội, tôi đã bước chân vào lĩnh vực kiến trúc sư và bắt đầu khám phá sự nghiệp của mình.
+
+Trải qua nhiều năm hoạt động trong lĩnh vực kiến trúc, tôi đã cảm nhận sự hiệp nhất về tầm nhìn và giá trị mà AVALO mang đến cho cộng đồng. Cùng với triết lý này, tôi đã chính thức gia nhập gia đình AVALO từ năm 2014 và không ngừng đóng góp mạnh mẽ vào sứ mệnh và phát triển của tổ chức cho đến thời điểm hiện tại.
+#ktsnhat
